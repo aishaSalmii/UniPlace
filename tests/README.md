@@ -341,7 +341,15 @@ If JAVA_HOME is not configured, set it to your installed JDK folder before runni
 | USR-TC-01 | UserServiceTest.passwordChangeRejectsPasswordWithoutDigit | Reject passwords without digits | FAIL |
 | USR-TC-08 | SecurityTest.recruiterCannotViewAnotherCompanyApplication | Block cross-company application access | FAIL |
 | USR-TC-09 | SecurityTest.studentCannotViewAnotherStudentsApplication | Block access to another student's application | FAIL |
+| USR-TC-11 | SecurityTest.logoutWithoutCsrfTokenIsForbidden | Reject logout POST without CSRF | PASS |
+| USR-TC-12 | SecurityTest.coordinatorSettingsWithoutCsrfTokenIsForbidden | Reject Settings POST without CSRF | FAIL — expected 403, received 302; #46 |
 
 These tests currently fail because they reproduce known security defects.
+
+Manual session-timeout check USR-TC-13: PASS.
+After 31 minutes of inactivity, accessing /student/profile
+redirected to login. This manual result is not included in
+the automated Portal test total.
+
 
 JaCoCo is skipped because version 0.8.12 has compatibility issues with Java 25.
