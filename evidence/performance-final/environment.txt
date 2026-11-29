@@ -1,0 +1,9 @@
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+      Model Name: MacBook Pro
+      Model Identifier: MacBookPro17,1
+      Chip: Apple M1
+      Total Number of Cores: 8 (4 Performance and 4 Efficiency)
+      Memory: 8 GB
+      Browser: Google Chrome 158.0.8127.37 (arm64)
