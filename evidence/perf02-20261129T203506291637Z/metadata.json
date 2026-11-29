@@ -1,0 +1,16 @@
+{
+  "started_utc": "2026-11-29T20:35:06.292212+00:00",
+  "tested_commit": "8117f656215f2185e51dc37b4524579517f2b93a",
+  "engine_jar_sha256": "26fdf1c6985c9b394fb108068316657ba75198d445b9d8909d8bf6cb193cf0b9",
+  "script_sha256": "8835d082ce27a5c2aff913e5b2f665fe02210fc7cd4ecd8eebfd9f52ce8f021c",
+  "python": "3.14.3",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "samples_per_endpoint": 100,
+  "warmups_per_endpoint": 5,
+  "base_url": "http://127.0.0.1:8081/api/v1",
+  "connection_policy": "New HTTP connection for every request",
+  "timing_scope": "Connection establishment, request and complete body receipt; excludes JSON parsing, validation and evidence writing",
+  "percentile_method": "Nearest rank: sorted[ceil(0.95*n)-1]",
+  "scope": "Sequential local requests; fixed valid workloads. Not a concurrent-user or exhaustive workload test."
+}
