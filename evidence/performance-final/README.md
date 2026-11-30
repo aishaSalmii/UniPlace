@@ -71,3 +71,43 @@ also be linked to establish the required workload.
 Candidates and Outbox results are pending separate team evidence.
 PERF-02 Engine timing and PERF-03 concurrent-user testing are
 separate checks and are not covered by these results.
+
+## PERF-04 — Coordinator Dashboard
+
+Tester: Aisha
+Collection dates: 29–30 November 2026
+URL: http://127.0.0.1:8080/dashboard
+Role: Coordinator
+
+Twenty distinct traces were collected. Each showed the four
+populated dashboard cards: 17 open postings, 670 active
+applications, 0 pending offers and 0 overdue offers.
+
+Run 01 used a different viewport and is retained separately.
+Runs 02–20 form the consistent-viewport series.
+
+| Measure | Runs 02–20 |
+| --- | ---: |
+| Sample count | 19 |
+| Estimated p95 | 98.847 ms |
+| Minimum | 58.500 ms |
+| Maximum | 98.847 ms |
+
+Timing was estimated from the populated-card screenshot's
+expected display timestamp relative to navigationStart.
+Nearest-rank p95 for 19 samples selects the 19th sorted value.
+
+Run 01's separate estimate was 93.776 ms.
+
+Evidence: dashboard-run-01.json.gz through
+dashboard-run-20.json.gz, and dashboard-before-test.png.
+
+Verdict: INCONCLUSIVE.
+PERF-04 says the dashboard loads "quickly under normal load"
+but specifies no numeric acceptance threshold. Instructor
+clarification is needed before assigning PASS or FAIL.
+
+Scope: Coordinator Dashboard only, local machine, cache enabled,
+no artificial CPU/network throttling. Screenshot timings are
+approximate and do not prove interactivity or correctness of
+the displayed counts. Other role dashboards were not measured.
