@@ -1,0 +1,35 @@
+{
+  "eligibility": {
+    "samples": 100,
+    "threshold_ms": 200,
+    "p95_ms": 1.255583,
+    "maximum_ms": 1.764833,
+    "transport_errors": 0,
+    "incorrect_responses": 0,
+    "warmup_problems": 0,
+    "timing_verdict": "PASS",
+    "correctness_verdict": "PASS"
+  },
+  "match": {
+    "samples": 100,
+    "threshold_ms": 200,
+    "p95_ms": 1.136875,
+    "maximum_ms": 2.144708,
+    "transport_errors": 0,
+    "incorrect_responses": 0,
+    "warmup_problems": 0,
+    "timing_verdict": "PASS",
+    "correctness_verdict": "PASS"
+  },
+  "rank": {
+    "samples": 100,
+    "threshold_ms": 500,
+    "p95_ms": 54.525083,
+    "maximum_ms": 55.631542,
+    "transport_errors": 0,
+    "incorrect_responses": 100,
+    "warmup_problems": 5,
+    "timing_verdict": "PASS",
+    "correctness_verdict": "FAIL"
+  }
+}

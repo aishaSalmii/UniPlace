@@ -1,0 +1,316 @@
+endpoint,phase,run,elapsed_ms,http_status,correct_response,problem
+eligibility,warmup,1,7.680416,200,True,
+eligibility,warmup,2,1.017125,200,True,
+eligibility,warmup,3,0.895084,200,True,
+eligibility,warmup,4,0.854000,200,True,
+eligibility,warmup,5,0.892042,200,True,
+eligibility,measured,1,1.320000,200,True,
+eligibility,measured,2,1.255583,200,True,
+eligibility,measured,3,1.266417,200,True,
+eligibility,measured,4,1.226375,200,True,
+eligibility,measured,5,1.216959,200,True,
+eligibility,measured,6,1.217958,200,True,
+eligibility,measured,7,1.189458,200,True,
+eligibility,measured,8,1.151250,200,True,
+eligibility,measured,9,1.157125,200,True,
+eligibility,measured,10,1.166750,200,True,
+eligibility,measured,11,0.802208,200,True,
+eligibility,measured,12,0.847416,200,True,
+eligibility,measured,13,0.899250,200,True,
+eligibility,measured,14,0.976292,200,True,
+eligibility,measured,15,1.077750,200,True,
+eligibility,measured,16,1.100000,200,True,
+eligibility,measured,17,1.087709,200,True,
+eligibility,measured,18,1.188708,200,True,
+eligibility,measured,19,1.164916,200,True,
+eligibility,measured,20,1.185875,200,True,
+eligibility,measured,21,1.119167,200,True,
+eligibility,measured,22,1.076625,200,True,
+eligibility,measured,23,1.096625,200,True,
+eligibility,measured,24,0.714792,200,True,
+eligibility,measured,25,1.087125,200,True,
+eligibility,measured,26,0.763167,200,True,
+eligibility,measured,27,0.703416,200,True,
+eligibility,measured,28,0.723208,200,True,
+eligibility,measured,29,0.754791,200,True,
+eligibility,measured,30,0.787583,200,True,
+eligibility,measured,31,0.774458,200,True,
+eligibility,measured,32,0.750458,200,True,
+eligibility,measured,33,0.754334,200,True,
+eligibility,measured,34,0.767375,200,True,
+eligibility,measured,35,1.121375,200,True,
+eligibility,measured,36,1.127083,200,True,
+eligibility,measured,37,1.077125,200,True,
+eligibility,measured,38,1.078833,200,True,
+eligibility,measured,39,1.064667,200,True,
+eligibility,measured,40,1.764833,200,True,
+eligibility,measured,41,1.389125,200,True,
+eligibility,measured,42,1.599667,200,True,
+eligibility,measured,43,1.167875,200,True,
+eligibility,measured,44,0.748709,200,True,
+eligibility,measured,45,0.679125,200,True,
+eligibility,measured,46,0.742709,200,True,
+eligibility,measured,47,0.758750,200,True,
+eligibility,measured,48,0.712667,200,True,
+eligibility,measured,49,0.751417,200,True,
+eligibility,measured,50,0.753166,200,True,
+eligibility,measured,51,0.709250,200,True,
+eligibility,measured,52,0.686459,200,True,
+eligibility,measured,53,0.692583,200,True,
+eligibility,measured,54,0.896625,200,True,
+eligibility,measured,55,1.028333,200,True,
+eligibility,measured,56,1.018709,200,True,
+eligibility,measured,57,1.071500,200,True,
+eligibility,measured,58,1.081959,200,True,
+eligibility,measured,59,1.061959,200,True,
+eligibility,measured,60,1.034542,200,True,
+eligibility,measured,61,1.040709,200,True,
+eligibility,measured,62,1.033916,200,True,
+eligibility,measured,63,1.116959,200,True,
+eligibility,measured,64,1.062125,200,True,
+eligibility,measured,65,1.042541,200,True,
+eligibility,measured,66,1.127625,200,True,
+eligibility,measured,67,1.084708,200,True,
+eligibility,measured,68,1.018125,200,True,
+eligibility,measured,69,1.019583,200,True,
+eligibility,measured,70,1.022000,200,True,
+eligibility,measured,71,0.723166,200,True,
+eligibility,measured,72,0.650875,200,True,
+eligibility,measured,73,0.750917,200,True,
+eligibility,measured,74,1.011625,200,True,
+eligibility,measured,75,0.727750,200,True,
+eligibility,measured,76,0.712000,200,True,
+eligibility,measured,77,0.690708,200,True,
+eligibility,measured,78,0.821667,200,True,
+eligibility,measured,79,1.092708,200,True,
+eligibility,measured,80,1.035333,200,True,
+eligibility,measured,81,1.024125,200,True,
+eligibility,measured,82,1.004041,200,True,
+eligibility,measured,83,1.017583,200,True,
+eligibility,measured,84,1.003083,200,True,
+eligibility,measured,85,1.015250,200,True,
+eligibility,measured,86,1.114708,200,True,
+eligibility,measured,87,1.122667,200,True,
+eligibility,measured,88,1.112958,200,True,
+eligibility,measured,89,1.115917,200,True,
+eligibility,measured,90,1.107333,200,True,
+eligibility,measured,91,1.068625,200,True,
+eligibility,measured,92,1.076167,200,True,
+eligibility,measured,93,1.107083,200,True,
+eligibility,measured,94,1.061583,200,True,
+eligibility,measured,95,1.075916,200,True,
+eligibility,measured,96,0.802959,200,True,
+eligibility,measured,97,0.875083,200,True,
+eligibility,measured,98,0.769375,200,True,
+eligibility,measured,99,0.742667,200,True,
+eligibility,measured,100,0.713625,200,True,
+match,warmup,1,0.771041,200,True,
+match,warmup,2,1.056709,200,True,
+match,warmup,3,1.083041,200,True,
+match,warmup,4,1.067667,200,True,
+match,warmup,5,1.139875,200,True,
+match,measured,1,0.792541,200,True,
+match,measured,2,0.788125,200,True,
+match,measured,3,0.775834,200,True,
+match,measured,4,0.914042,200,True,
+match,measured,5,1.023333,200,True,
+match,measured,6,1.033250,200,True,
+match,measured,7,0.990500,200,True,
+match,measured,8,0.739000,200,True,
+match,measured,9,1.077875,200,True,
+match,measured,10,1.018375,200,True,
+match,measured,11,1.136375,200,True,
+match,measured,12,0.810708,200,True,
+match,measured,13,1.051875,200,True,
+match,measured,14,0.881208,200,True,
+match,measured,15,0.765917,200,True,
+match,measured,16,0.833667,200,True,
+match,measured,17,0.747208,200,True,
+match,measured,18,0.720834,200,True,
+match,measured,19,0.672125,200,True,
+match,measured,20,0.705667,200,True,
+match,measured,21,0.656875,200,True,
+match,measured,22,0.980417,200,True,
+match,measured,23,1.038084,200,True,
+match,measured,24,1.055167,200,True,
+match,measured,25,0.997875,200,True,
+match,measured,26,1.036875,200,True,
+match,measured,27,1.042875,200,True,
+match,measured,28,1.072792,200,True,
+match,measured,29,1.077875,200,True,
+match,measured,30,1.044125,200,True,
+match,measured,31,0.893500,200,True,
+match,measured,32,0.767750,200,True,
+match,measured,33,0.689541,200,True,
+match,measured,34,0.736750,200,True,
+match,measured,35,0.717000,200,True,
+match,measured,36,0.726833,200,True,
+match,measured,37,0.747958,200,True,
+match,measured,38,0.713208,200,True,
+match,measured,39,0.702500,200,True,
+match,measured,40,0.710667,200,True,
+match,measured,41,0.667166,200,True,
+match,measured,42,0.657709,200,True,
+match,measured,43,0.655334,200,True,
+match,measured,44,0.695125,200,True,
+match,measured,45,1.047083,200,True,
+match,measured,46,1.065250,200,True,
+match,measured,47,1.078542,200,True,
+match,measured,48,1.192125,200,True,
+match,measured,49,1.061209,200,True,
+match,measured,50,1.067042,200,True,
+match,measured,51,1.136875,200,True,
+match,measured,52,0.998000,200,True,
+match,measured,53,0.971416,200,True,
+match,measured,54,0.847667,200,True,
+match,measured,55,0.804917,200,True,
+match,measured,56,0.897833,200,True,
+match,measured,57,0.859291,200,True,
+match,measured,58,2.144708,200,True,
+match,measured,59,1.214875,200,True,
+match,measured,60,0.974833,200,True,
+match,measured,61,0.897084,200,True,
+match,measured,62,0.908709,200,True,
+match,measured,63,0.899709,200,True,
+match,measured,64,0.862500,200,True,
+match,measured,65,0.922125,200,True,
+match,measured,66,1.167042,200,True,
+match,measured,67,1.062083,200,True,
+match,measured,68,0.758000,200,True,
+match,measured,69,0.702250,200,True,
+match,measured,70,0.725375,200,True,
+match,measured,71,0.772125,200,True,
+match,measured,72,0.792208,200,True,
+match,measured,73,0.759375,200,True,
+match,measured,74,0.766709,200,True,
+match,measured,75,0.731292,200,True,
+match,measured,76,0.806083,200,True,
+match,measured,77,0.895542,200,True,
+match,measured,78,0.711125,200,True,
+match,measured,79,0.721750,200,True,
+match,measured,80,0.679083,200,True,
+match,measured,81,0.852125,200,True,
+match,measured,82,0.892167,200,True,
+match,measured,83,0.768500,200,True,
+match,measured,84,0.844042,200,True,
+match,measured,85,0.725917,200,True,
+match,measured,86,1.033500,200,True,
+match,measured,87,1.063208,200,True,
+match,measured,88,1.059334,200,True,
+match,measured,89,1.027125,200,True,
+match,measured,90,1.019583,200,True,
+match,measured,91,0.884417,200,True,
+match,measured,92,0.856958,200,True,
+match,measured,93,0.847875,200,True,
+match,measured,94,1.105375,200,True,
+match,measured,95,1.143125,200,True,
+match,measured,96,1.098584,200,True,
+match,measured,97,1.064042,200,True,
+match,measured,98,1.056875,200,True,
+match,measured,99,0.836625,200,True,
+match,measured,100,0.838083,200,True,
+rank,warmup,1,95.425833,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,warmup,2,55.395333,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,warmup,3,53.688333,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,warmup,4,53.252084,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,warmup,5,52.112125,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,1,53.910417,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,2,52.660000,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,3,53.874042,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,4,55.515500,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,5,53.364709,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,6,54.525083,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,7,53.017416,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,8,52.155041,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,9,53.115458,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,10,52.812125,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,11,52.308583,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,12,53.880125,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,13,55.631542,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,14,52.752084,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,15,53.410834,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,16,52.203916,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,17,53.451500,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,18,53.473166,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,19,52.353916,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,20,53.143959,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,21,53.232958,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,22,51.797166,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,23,54.499917,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,24,54.449459,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,25,53.472458,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,26,53.766292,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,27,52.185542,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,28,52.474041,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,29,54.856375,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,30,52.480167,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,31,52.735375,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,32,52.421875,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,33,52.002167,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,34,52.677375,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,35,52.889875,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,36,51.629625,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,37,52.646708,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,38,52.602583,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,39,51.568042,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,40,52.715375,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,41,52.187833,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,42,52.489375,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,43,52.647708,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,44,51.187750,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,45,52.898791,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,46,52.579167,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,47,51.732375,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,48,52.935333,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,49,53.107541,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,50,52.199000,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,51,53.029458,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,52,52.083500,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,53,52.645500,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,54,52.707542,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,55,51.724833,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,56,52.339000,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,57,52.504833,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,58,51.618125,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,59,52.631541,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,60,52.788667,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,61,51.461208,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,62,52.541208,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,63,51.898875,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,64,52.627959,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,65,52.459042,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,66,51.779042,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,67,52.925458,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,68,52.585333,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,69,51.679125,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,70,55.186917,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,71,54.361833,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,72,53.232000,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,73,52.710917,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,74,52.603750,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,75,53.625250,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,76,53.505000,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,77,53.131833,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,78,52.664792,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,79,52.856875,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,80,51.491917,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,81,52.710916,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,82,52.854459,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,83,51.718208,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,84,53.516959,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,85,52.380541,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,86,52.873500,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,87,52.629750,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,88,53.327458,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,89,55.527125,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,90,54.292667,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,91,52.336500,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,92,52.503083,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,93,52.762042,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,94,51.715625,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,95,52.945667,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,96,52.478875,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,97,51.649291,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,98,52.799500,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,99,51.547291,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
+rank,measured,100,52.686250,200,False,Expected ranked IDs 1–200 and aboveCut IDs 1–10
