@@ -67,3 +67,64 @@ require separate limit checks.
 Apply server-side pagination or an explicit maximum result count.
 If page size is configurable by the request, enforce an upper bound.
 Add regression checks using more matching records than the limit.
+
+## Coordinator Applications — bounded output
+
+Route: /coordinator/applications
+
+Source inspection confirms:
+- The controller accepts page, but no client-supplied page size.
+- ApplicationService.PAGE_SIZE is fixed at 20.
+- pageForCoordinator returns a sublist of at most 20 records.
+
+Verdict: PASS for the inspected route's output-bound check.
+
+Limitation: the service first loads all applications using
+findAll(), then filters, sorts and paginates in memory.
+This is a separate scalability concern; it does not make
+the returned page unbounded.
+
+## Candidates — source-inspected limit
+
+Route: /recruiter/postings/{id}/candidates
+
+RankingService.MAX_CANDIDATES is 500.
+The service refuses ranking when more than 500 active
+applications exist. The controller catches that refusal
+and displays an empty candidate list with an error.
+
+For permitted inputs, the service builds the displayed list
+from IDs returned by the Engine.
+
+Conclusion: an explicit input limit exists; missing pagination
+alone does not establish an unbounded-list defect here.
+
+Limitations:
+- The 500/501 boundary was not executed.
+- All matching applications are loaded before the size check.
+- Output depends on the Engine response; the service does not
+  independently cap the returned list or remove duplicate IDs.
+
+  ## Coordinator Outbox — unbounded results
+
+Issue: https://github.com/aishaSalmii/UniPlace/issues/65
+Route: /coordinator/outbox
+Test date: 30 November 2026
+
+Browser comparison showed the same leading notifications
+for page=0 and page=1.
+
+Source inspection confirms:
+- CoordinatorController.outbox accepts page but ignores it.
+- It calls the repository overload returning all notifications.
+- new PageImpl<>(completeList) does not apply pagination.
+- The available Pageable repository overload is not used.
+
+Verdict: FAIL for the inspected Outbox route under PERF-05.
+No response-time failure or memory exhaustion is claimed.
+
+Evidence:
+- outbox-page-0.png
+- outbox-page-1.png
+- CoordinatorController.java
+- NotificationRepository.java
