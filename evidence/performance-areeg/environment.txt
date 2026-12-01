@@ -1,0 +1,9 @@
+Test date: 29 November 2026 (Candidates), 30 November and 1 December 2026 (Outbox)
+Operating system: Windows 11 Version 26H2 (Build 26300.9974), 64-bit
+CPU: 13th Gen Intel(R) Core(TM) i7-1355U, 10 cores / 12 logical processors
+RAM: 15.7 GB
+Google Chrome version: 158.0.8127.88 (Official Build) (64-bit)
+Java: Temurin OpenJDK 21.0.13 (see java-version.txt)
+Display scaling: 150% (DPR 1.5)
+Application total: 1116 (seed data 116 + 1,000 generated with Coordinator > Tools > Generate test data, 29 Nov 2026)
+Startup command: .\start.cmd   (Portal built from source at the tested commit; no --reset)
