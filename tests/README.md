@@ -254,24 +254,78 @@ HTML parsing and browser rendering are excluded from timing.
 Reference-hardware compliance, filters, ownership and concurrent
 users are not established.
 
-## Other suites and pending work
+## Performance tests (PERF-01 to PERF-05)
 
-| Area | Location or status |
+All performance evidence is local. No host was limited to the reference laptop
+(4 cores, 8 GB); record your own hardware, OS, Java and browser versions with every run.
+
+### PERF-02 Engine timing (Aisha)
+
+Start the Engine, then from the repository root:
+
+```bash
+python3 tests/performance/measure_engine.py --samples 100 --warmups 5
+```
+
+Windows: `py tests\performance\measure_engine.py --samples 100 --warmups 5`.
+The script sends 5 warm-up and 100 measured requests to `/eligibility`, `/match`
+and `/rank` (200 candidates, 10 seats) at http://127.0.0.1:8081/api/v1, checks every
+response for correctness separately from timing, and writes
+`evidence/perf02-<timestamp>/` (metadata.json, requests.json, responses.jsonl,
+timings.csv, summary.json). p95 is the nearest-rank value. Recorded run:
+`evidence/perf02-20261129T203506291637Z/` (timing PASS; ranking cutoff incorrect, #16).
+
+### PERF-03 50-user load test (Lana)
+
+Plan: `tests/performance/portal-load.jmx` (JMeter 5.6.3). 50 threads, 30 s ramp-up,
+330 s duration, Portal at 127.0.0.1:8080. Each thread logs in, extracts the CSRF tokens,
+submits one application and then browses postings with a 5 s timer.
+
+1. Create 50 fictional student accounts that are eligible to apply (documents uploaded).
+2. Write them to a CSV file with no header, one `username,password` per line.
+3. In the plan, set the CSV Data Set `filename` and the results-file path to your own
+   folders (the committed plan uses `C:\UniPlace-PERF03\`).
+4. Start the Portal and run in non-GUI mode:
+
+```bash
+jmeter -n -t tests/performance/portal-load.jmx -l perf03-results.jtl
+```
+
+5. Count the applications and distinct students created by the run in the H2 console.
+
+Recorded run: `evidence/perf03/` (3,304 requests, 0 errors, maximum 1,520 ms,
+50 applications from 50 students; all 50 threads active for 295.8 s).
+
+### PERF-01 and PERF-04 browser timing (Aisha, Areeg)
+
+Manual Chrome DevTools Performance traces with screenshots enabled, cache enabled
+and no throttling. Use seed data plus 1,000 generated applications (Coordinator,
+Tools, generate test data). Do 5 warm-up reloads, then record 20 runs per page,
+keeping the same window size for every run. Take the time at which the first
+screenshot with populated rows appears, relative to navigation start, and report
+nearest-rank p95 = observation ceil(0.95 × n). Evidence: `evidence/performance-final/`
+(Applications, Postings, dashboard) and `evidence/performance-areeg/` (Candidates, Outbox).
+
+### PERF-05 list limits (Aisha)
+
+Manual check plus source inspection: open each list (Postings, Applications,
+Candidates, Outbox) with more rows than one page and confirm that a page or an
+enforced maximum applies; then inspect the controller, service and repository
+methods behind the route. Evidence: `evidence/perf05/` (#63 Postings, #65 Outbox).
+
+## Suite overview
+
+| Area | Location |
 | --- | --- |
-| Offers and allowance | Areej adds commands and results when her suite is available |
-| Users and security | Lana adds commands and results when her suite is available |
-| Manual/system checks | M01–M06 have recorded executions with remaining scope limitations; see docs/student-applications-results.md. Posting-filter pagination failed on 25 November (#29). |
-| Performance testing | M03 Python HTTP runner documented above; historical local results recorded. Broader performance scope remains unverified. |
-| AI Assistant evaluation | `tests/ai-eval/`; add runnable scripts and recorded results when available |
+| Student Applications | Sections 1–3 and the M01/M03 sections in this file |
+| Offers and allowance | "Offers, allowance, notifications and AI Assistant tests — Areeg" below |
+| Users and security | "Users and Security automated tests — Lana" below |
+| Performance | "Performance tests" above |
+| Manual/system checks | Step by step in docs/test-cases.md and the module files in docs/ |
+| AI Assistant | Mocked client and fake provider below; real-model evaluation (O-25) not executed |
 
-Suggested folders such as `tests/api/`, `tests/e2e/` and
-`tests/performance/` may be used for additional suites.
-The implemented Student Applications scripts currently use
-`tests/acceptance/`.
-
-Each contributor must update this document when adding a suite.
-Preserve existing instructions and distinguish planned tests
-from executed results.
+Each contributor updates this document when adding a suite and distinguishes
+planned tests from executed results.
 
 ## Student Applications — M01 HTTP concurrency and retry
 
