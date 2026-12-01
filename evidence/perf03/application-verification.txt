@@ -1,0 +1,3 @@
+﻿TOTAL_APPLICATIONS | UNIQUE_STUDENTS
+50                 | 50
+(1 row, 33 ms)
