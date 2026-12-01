@@ -1,0 +1,21 @@
+PERF-03 - UniPlace Portal Performance Test
+Date: December 1, 2026
+
+Virtual users: 50
+Ramp-up: 30 seconds
+Configured duration: 330 seconds
+
+Total HTTP requests: 3304
+Failed requests: 0
+Requests exceeding 3000 ms: 0
+Maximum response time: 1520 ms
+Successful application requests: 50
+Distinct applications verified in H2 database: 50
+
+Acceptance criteria:
+Zero request errors: PASS
+All recorded requests <= 3000 ms: PASS
+50 successful application requests: PASS
+
+Note: The configured duration is 330 seconds.
+Sustained concurrency still requires review of active-thread timing.
