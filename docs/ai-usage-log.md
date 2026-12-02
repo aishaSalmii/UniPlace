@@ -27,8 +27,8 @@ One entry per meaningful use.
 |01/12/2026|Areeg|Claude (Anthropic), Claude Opus 5.5|Individual statement and report check|Check my statement draft against the repository and the issues; explain R10; confirm that a report entry (B2, issue #26) was my work|Revised wording of the "My contribution" section and the list of missing items (peer table, PR #58 status, PERF-01, exact issue numbers)|I wrote the first draft and checked the final facts myself|Peer evaluation scores and comments written by me without AI|
 |01/12/2026|Lana|ChatGPT (GPT-6)|Guidance and assistance with PERF-03 performance testing and project documentation|Asked for explanations, troubleshooting help, step-by-step guidance and suggestions while working on the JMeter test and project documentation|Helpful explanations, configuration guidance and suggestions for interpreting results|Completed the practical work independently, including preparing the test accounts, running JMeter, checking the database and verifying the results against the evidence|Did not copy AI-generated work without review or rely on AI to perform the testing or produce results|
 |29/11/2026|Lana|ChatGPT (GPT-6)|Final report and project documentation|Asked for help organizing my own findings, ideas, and explanations into clear, professional documentation|Suggestions for structure, grammar, clarity, and wording|Reviewed and edited the suggestions to ensure they reflected my actual work and findings|Did not use wording or information that did not match my work|
-|01/11/2026|Lana|ChatGPT (GPT-6)|Presentation and live demo preparation|Asked for explanations and guidance to organize presentation content and prepare to explain my testing work|Explanations, suggested structure, and help making technical points easier to understand|Used my own project knowledge and adjusted the content to match what I completed|Did not include explanations or claims I could not support|
-|02/11/2026|Lana|ChatGPT (GPT-6)|Individual statement|Provided my own experiences and ideas and asked ChatGPT to organize the wording and improve clarity|Wording and organization suggestions|Reviewed and adjusted the statement so it represented my own experience and contribution|Did not include experiences or contributions that were not mine|
+|01/12/2026|Lana|ChatGPT (GPT-6)|Presentation and live demo preparation|Asked for explanations and guidance to organize presentation content and prepare to explain my testing work|Explanations, suggested structure, and help making technical points easier to understand|Used my own project knowledge and adjusted the content to match what I completed|Did not include explanations or claims I could not support|
+|02/12/2026|Lana|ChatGPT (GPT-6)|Individual statement|Provided my own experiences and ideas and asked ChatGPT to organize the wording and improve clarity|Wording and organization suggestions|Reviewed and adjusted the statement so it represented my own experience and contribution|Did not include experiences or contributions that were not mine|
 
 ## Reflection
 
@@ -85,7 +85,9 @@ remained pending because credentials were unavailable.
 
 Lana used ChatGPT as a support tool for Users and Security test design, automated regression checks, GitHub workflows, troubleshooting, and project documentation. She used AI to understand testing concepts, receive step-by-step guidance, and improve the organization and clarity of her writing. For written work, she provided her own ideas, findings, and points before asking AI to help organize and refine the wording. She personally carried out the testing activities, reviewed the suggestions, and verified results against the relevant reports, issue evidence, and repository history.
 
-The Settings-CSRF test's failed HTTP assertion does not, by itself, verify its later unchanged-setting assertion; any mutation claim needs separate evidence.Remaining performance, real-model AI and system-test gaps
+The Settings-CSRF test's failed HTTP assertion does not, by itself, verify its later unchanged-setting assertion; any mutation claim needs separate evidence.
+
+Remaining performance, real-model AI and system-test gaps
 are explicitly retained. AI-generated explanations were not
 treated as execution evidence. Each member remains responsible
 for verifying their own recorded contribution.
